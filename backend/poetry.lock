@@ -1944,22 +1944,22 @@ files = [
 
 [[package]]
 name = "inscriptis"
-version = "2.7.0"
+version = "2.7.6"
 description = "inscriptis - HTML to text converter."
 optional = false
-python-versions = "<3.15,>=3.10"
+python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "inscriptis-2.7.0-py3-none-any.whl", hash = "sha256:db368f67e7c0624df2fdff7bee1c3a74e795ff536fabce252e3ff29f9c28c23e"},
-    {file = "inscriptis-2.7.0.tar.gz", hash = "sha256:52ee95e63611ba46481f0be5cf56988d4a1b9672e382c9b1cea2e0ff90bb29f3"},
+    {file = "inscriptis-2.7.6-py3-none-any.whl", hash = "sha256:bd0e86bc48c1e42b9e6e0000c47a9232214b6d89b124168ac3ec2abca23bbf5c"},
+    {file = "inscriptis-2.7.6.tar.gz", hash = "sha256:b8fe23c5ae4db33c9d1c5e1b7d000dbfa1decbea7b605ac87e0f5d8f8abc3ce6"},
 ]
 
 [package.dependencies]
-lxml = ">=5.4.0,<6.0.0"
+lxml = ">=5.4.0,<6.2.0"
 requests = ">=2.32.3,<3.0.0"
 
 [package.extras]
-web-service = ["fastapi (>=0.115.11,<1.0.0)", "uvicorn (>=0.34.0,<1.0.0)"]
+web-service = ["fastapi (>=0.118.0,<1.0.0)", "uvicorn (>=0.38.0,<1.0.0)"]
 
 [[package]]
 name = "ir-datasets"
