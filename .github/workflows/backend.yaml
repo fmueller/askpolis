@@ -22,7 +22,7 @@ env:
 jobs:
   lint-and-typecheck:
     name: Linting and Type Checking
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     defaults:
       run:
         working-directory: ${{ env.WORKING_DIRECTORY }}
@@ -62,7 +62,7 @@ jobs:
   unit-tests:
     name: Unit Tests
     needs: lint-and-typecheck
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     defaults:
       run:
         working-directory: ${{ env.WORKING_DIRECTORY }}
@@ -100,7 +100,7 @@ jobs:
   integration-tests:
     name: Integration Tests
     needs: lint-and-typecheck
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     defaults:
       run:
         working-directory: ${{ env.WORKING_DIRECTORY }}
@@ -261,7 +261,7 @@ jobs:
   e2e-tests:
     name: End-to-End Tests
     needs: [ lint-and-typecheck, build-test-image ]
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     defaults:
       run:
         working-directory: ${{ env.WORKING_DIRECTORY }}
